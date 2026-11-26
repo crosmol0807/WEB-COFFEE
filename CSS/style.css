@@ -1,8 +1,9 @@
-        *{
-            margin:0;
-            padding:0;
+        * {
+            margin: 0;
+            padding: 0;
             box-sizing: border-box;
         }
+
         .cta-container {
             background-image: url("hero1.jpg");
             /* Imagen de fondo */
@@ -21,7 +22,7 @@
         }
 
         .cta-text {
-            color: #333;
+            color: #000000;
             /* Color del texto oscuro */
             font-size: 28px;
             font-weight: bold;
@@ -44,4 +45,10 @@
             /* Cambio de cursor al pasar el ratón */
             text-transform: uppercase;
             /* Texto en mayúsculas */
+
+          
         }
+          .cta-background-color {
+                background-color: #ac2c52;
+            }   
+            .cta
