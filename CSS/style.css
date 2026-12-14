@@ -20,4 +20,13 @@ body {
     background-color: var(--color-fondo);
     color: var(--color-texto);
 }
+/* 2. CONTENEDOR PRINCIPAL  */
+.header-principal {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
 
+
+
+        }
