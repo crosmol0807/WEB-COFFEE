@@ -3,42 +3,62 @@
             padding: 0;
             box-sizing: border-box;
         }
-
+:root {
+    --color-fondo: #3b141c;
+    --color-acento: #f3961c;
+    --color-texto: #ffffff;
+    --tipografia-principal: "Courier New", Courier, monospace;
+    --tipografia-subtitulo: "Kaushan Script", cursive;
         .cta-container {
-            background-image: url("hero1.jpg");
-            /* Imagen de fondo */
-            background-size: cover;
-            /* Ajusta la imagen al contenedor */
-            background-position: center;
-            /* Centra la imagen verticalmente y la coloca en la parte superior */
-            background-repeat: no-repeat;
-            /* No se repite la imagen de fondo */
-            background-attachment: scroll;
-            /* Fondo desplazable con el contenido */
-            text-align: center;
-            /* Alineación del contenido al centro */
-            padding: 200px;
-            height: 100vh;
+
+body {
+    font-family: var(--tipografia-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+           
+           
+          
         }
 
         .cta-text {
-            color: #000000;
+            color: #ffffff;
             /* Color del texto oscuro */
             font-size: 28px;
             font-weight: bold;
             padding-bottom: 50px;
         }
 
-        .cta-button {
-            background-color: #626bb2;
+      
+        }
+          .cta-background-color {
+                background-color: #3b141c;
+            }   
+/* CONTENEDOR PRINCIPAL Y INICIO DE LA ESTRUDCTURA */
+Header-principal{
+    min-height: 100vh;
+    display: flex;
+    flex-direccion: column;
+}  
+/* Ajusta la imagen al contenedor */
+ background-position: center;
+/* Centra la imagen verticalmente y la coloca en la parte superior */
+background-repeat: no-repeat;
+/* No se repite la imagen de fondo */
+background-attachment: scroll;
+/* Fondo desplazable con el contenido */
+text-align: center;
+ /* Alineación del contenido al centro */
+padding: 200px;
+height: 100vh;
+  .cta-button {
+            background-color: #eb9138;
             /* Color de fondo del botón */
-            color: #fff;
+            color: #ffffff;
             /* Color del texto del botón en blanco */
             padding: 15px 30px;
             /* Relleno del botón */
-            border: none;
-            /* Sin borde */
-            border-radius: 5px;
+            border-radius: 50px;
             /* Bordes redondeados */
             font-size: 20px;
             cursor: pointer;
@@ -47,8 +67,4 @@
             /* Texto en mayúsculas */
 
           
-        }
-          .cta-background-color {
-                background-color: #ac2c52;
-            }   
-            .cta
+}
