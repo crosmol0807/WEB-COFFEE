@@ -38,17 +38,17 @@ body {
 Header-principal{
     min-height: 100vh;
     display: flex;
-    flex-direccion: column;
+    flex-direction: column;
 }  
 /* Ajusta la imagen al contenedor */
- background-position: center;
+      background-position : center;
 /* Centra la imagen verticalmente y la coloca en la parte superior */
 background-repeat: no-repeat;
 /* No se repite la imagen de fondo */
 background-attachment: scroll;
 /* Fondo desplazable con el contenido */
 text-align: center;
- /* Alineación del contenido al centro */
+ /* Alineaci ón del contenido al centro */
 padding: 200px;
 height: 100vh;
   .cta-button {
